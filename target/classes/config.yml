@@ -1,0 +1,6 @@
+general:
+  on-first-join:
+    money: true
+    amount: 1000
+gui:
+  display-name: "&bATM"

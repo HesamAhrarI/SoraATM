@@ -1,0 +1,60 @@
+# =========================================================
+#                ⚡ SoraATM - Messages ⚡
+#   Customize all plugin messages from this file!
+#   Color codes: use & + code (e.g. &a, &c, &l)
+#   Placeholders:
+#     %player% → player name
+#     %card%   → card number
+#     %amount% → transaction amount
+#     %balance% → card balance
+# =========================================================
+
+prefix: "&8[&bSoraATM&8]&r"
+
+# --- General ---
+only-players: "%prefix% &cOnly players can use this command!"
+usage: "%prefix% &eUsage: &a/atm <reload|gui|information <player>>"
+unknown-subcommand: "%prefix% &cUnknown subcommand! &7Use &a/atm <reload|gui|information <player>>"
+no-permission: "%prefix% &cYou do not have permission to use this command."
+player-not-found: "%prefix% &cPlayer %player% not found."
+block-set-success: "%prefix% &aBlock successfully saved with ID %id%!"
+no-target-block: "%prefix% &cYou are not looking at any block within 5 blocks!"
+no-blocks-saved: "%prefix% &cThere are no saved ATM blocks."
+block-remove-success: "%prefix% &aATM block with ID &b%id% &ahas been removed!"
+block-not-found: "%prefix% &cNo ATM block found with ID &b%id%&c!"
+teleport-success: "%prefix% &aTeleported to ATM block with ID &b%id%&a!"
+
+# --- Reload ---
+reload-start: "%prefix% &eReloading configuration..."
+reload-success: "%prefix% &aConfiguration has been successfully reloaded!"
+
+# --- ATM Cards ---
+show-card: "%prefix% &aYour card number is: &b%card%"
+show-players-card: "%prefix% &a%player%'s card number: &b%card%"
+no-card: "%prefix% &c%player% does not have a card yet."
+database-error: "%prefix% &cDatabase error occurred!"
+
+# --- Bank Operations ---
+enter-deposit: "%prefix% &eEnter the amount you want to deposit:"
+enter-withdraw: "%prefix% &eEnter the amount you want to withdraw:"
+enter-transfer-card: "%prefix% &eEnter the destination card number:"
+invalid-number: "%prefix% &cPlease enter a valid number!"
+amount-too-low: "%prefix% &cAmount must be greater than 0!"
+not-enough-money: "%prefix% &cYou don't have enough money!"
+not-enough-card-balance: "%prefix% &cYour card balance is not enough!"
+cannot-transfer-self: "%prefix% &cYou cannot transfer to your own card!"
+target-offline: "%prefix% &cThe target player is offline!"
+transfer-success: "%prefix% &aTransferred &b%amount% &ato card &b%card%&a successfully!"
+receive-success: "%prefix% &aYou received &b%amount% &afrom &b%player%&a!"
+current-balance: "%prefix% &aYour card balance: &b%balance%"
+invalid-card-format: "%prefix% &cPlease enter the card in format: xxxx - xxxx - xxxx - xxxx"
+card-not-exist: "%prefix% &cThis card does not exist!"
+
+help-message: |
+  %prefix% &eWelcome to SoraATM! &7Here are the available options:
+  &6- &aDeposit &7(Gold Ingot)
+  &6- &aWithdraw &7(Iron Ingot)
+  &6- &aTransfer &7(Diamond)
+  &6- &aCheck Balance &7(Emerald)
+  &6- &aYour Card Number &7(Netherite Ingot)
+  &6- &aHelp &7(Book)

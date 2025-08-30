@@ -1,0 +1,14 @@
+name: SoraATM
+version: '${project.version}'
+main: me.hesamai.soraatm.Main
+api-version: '1.19'
+author: [HesamAI]
+description: A advanced ATM minecraft plugin for your servers!
+depend: [Vault]
+softdepend:
+  - PlaceholderAPI
+commands:
+  atm:
+    description: ATM Main Command.
+    aliases: [soraatm]
+    usage: /atm
